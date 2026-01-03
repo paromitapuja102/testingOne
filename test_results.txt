@@ -1,0 +1,9 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.3, pytest-9.0.2, pluggy-1.6.0 -- C:\Users\IIT DU\AppData\Local\Programs\Python\Python313\python.exe
+cachedir: .pytest_cache
+rootdir: C:\xampp\htdocs\testingOne
+collecting ... collected 1 item
+
+test_functions.py::test_add PASSED                                       [100%]
+
+============================== 1 passed in 0.05s ==============================
